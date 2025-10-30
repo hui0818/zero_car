@@ -1,0 +1,1721 @@
+.zero-car {
+  background-color: #ffffff;
+  width: 100%;
+  min-width: 21471px;
+  min-height: 1080px;
+  position: relative;
+}
+
+.zero-car .section {
+  position: absolute;
+  top: 112px;
+  left: 17652px;
+  width: 1909px;
+  height: 909px;
+}
+
+.zero-car .point-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 423px;
+  height: 576px;
+  aspect-ratio: 0.73;
+  object-fit: cover;
+}
+
+.zero-car .img {
+  position: absolute;
+  top: 589px;
+  left: 561px;
+  width: 543px;
+  height: 320px;
+  aspect-ratio: 1.7;
+  object-fit: cover;
+}
+
+.zero-car .point-img-2 {
+  position: absolute;
+  top: 71px;
+  left: 1578px;
+  width: 321px;
+  height: 321px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.zero-car .point-img-3 {
+  position: absolute;
+  top: 298px;
+  left: 1350px;
+  width: 270px;
+  height: 367px;
+  aspect-ratio: 0.74;
+  object-fit: cover;
+}
+
+.zero-car .text-wrapper {
+  top: 173px;
+  left: 559px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 81px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .div {
+  top: 280px;
+  left: 559px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 81px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-2 {
+  top: 464px;
+  left: 559px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 26px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .p {
+  top: 516px;
+  left: 559px;
+  font-family: "Pretendard-Regular", Helvetica;
+  font-weight: 400;
+  color: #6f6f6f;
+  font-size: 18px;
+  line-height: 28px;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-3 {
+  top: 173px;
+  left: 881px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 81px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .word {
+  position: absolute;
+  top: 172px;
+  left: 723px;
+  width: 158px;
+  height: 116px;
+  aspect-ratio: 1.36;
+  object-fit: cover;
+}
+
+.zero-car .line {
+  position: absolute;
+  top: 451px;
+  left: 558px;
+  width: 40px;
+  height: 2px;
+}
+
+.zero-car .section-2 {
+  position: absolute;
+  top: 0;
+  left: 15376px;
+  width: 2082px;
+  height: 1080px;
+}
+
+.zero-car .title {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 805px;
+  height: 1080px;
+}
+
+.zero-car .point-cover {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 635px;
+  height: 1080px;
+  aspect-ratio: 0.59;
+  object-fit: cover;
+}
+
+.zero-car .sc-title-bg {
+  position: absolute;
+  top: 238px;
+  left: 412px;
+  width: 387px;
+  height: 583px;
+  background-color: #eeff86;
+}
+
+.zero-car .sc-line {
+  position: absolute;
+  top: 279px;
+  left: 651px;
+  width: 141px;
+  height: 1px;
+  object-fit: cover;
+}
+
+.zero-car .sc-title-button-bg {
+  position: absolute;
+  top: 723px;
+  left: 451px;
+  width: 309px;
+  height: 55px;
+  background-color: #000000;
+}
+
+.zero-car .text-wrapper-4 {
+  top: 386px;
+  left: 455px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 57px;
+  line-height: normal;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-5 {
+  top: 549px;
+  left: 454px;
+  font-family: "Pretendard-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  line-height: 27px;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-6 {
+  top: 737px;
+  left: 524px;
+  font-family: "Pretendard-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 22px;
+  line-height: 27px;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .point-small {
+  position: absolute;
+  top: 273px;
+  left: 451px;
+  width: 184px;
+  height: 15px;
+  aspect-ratio: 12.27;
+  object-fit: cover;
+}
+
+.zero-car .text-wrapper-7 {
+  top: 207px;
+  left: 1278px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 65px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .table {
+  position: absolute;
+  top: 344px;
+  left: 954px;
+  width: 1168px;
+  height: 486px;
+}
+
+.zero-car .rectangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 312px;
+  height: 67px;
+  background-color: #0035bd;
+}
+
+.zero-car .rectangle-2 {
+  position: absolute;
+  top: 79px;
+  left: 0;
+  width: 146px;
+  height: 407px;
+  background-color: #f4f5f9;
+}
+
+.zero-car .rectangle-3 {
+  position: absolute;
+  top: 79px;
+  left: 166px;
+  width: 146px;
+  height: 126px;
+  background-color: #f4f5f9;
+}
+
+.zero-car .rectangle-4 {
+  position: absolute;
+  top: 79px;
+  left: 324px;
+  width: 146px;
+  height: 126px;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #ececec;
+}
+
+.zero-car .rectangle-5 {
+  position: absolute;
+  top: 79px;
+  left: 652px;
+  width: 146px;
+  height: 126px;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #ececec;
+}
+
+.zero-car .rectangle-6 {
+  position: absolute;
+  top: 79px;
+  left: 488px;
+  width: 146px;
+  height: 126px;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #ececec;
+}
+
+.zero-car .rectangle-7 {
+  position: absolute;
+  top: 79px;
+  left: 816px;
+  width: 146px;
+  height: 126px;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #ececec;
+}
+
+.zero-car .rectangle-8 {
+  position: absolute;
+  top: 79px;
+  left: 980px;
+  width: 146px;
+  height: 126px;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #ececec;
+}
+
+.zero-car .rectangle-9 {
+  position: absolute;
+  top: 218px;
+  left: 324px;
+  width: 146px;
+  height: 126px;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #ececec;
+}
+
+.zero-car .rectangle-10 {
+  position: absolute;
+  top: 218px;
+  left: 652px;
+  width: 146px;
+  height: 126px;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #ececec;
+}
+
+.zero-car .rectangle-11 {
+  position: absolute;
+  top: 218px;
+  left: 488px;
+  width: 146px;
+  height: 126px;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #ececec;
+}
+
+.zero-car .rectangle-12 {
+  position: absolute;
+  top: 218px;
+  left: 816px;
+  width: 146px;
+  height: 126px;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #ececec;
+}
+
+.zero-car .rectangle-13 {
+  position: absolute;
+  top: 218px;
+  left: 980px;
+  width: 146px;
+  height: 126px;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #ececec;
+}
+
+.zero-car .rectangle-14 {
+  position: absolute;
+  top: 357px;
+  left: 324px;
+  width: 146px;
+  height: 126px;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #ececec;
+}
+
+.zero-car .rectangle-15 {
+  position: absolute;
+  top: 357px;
+  left: 652px;
+  width: 146px;
+  height: 126px;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #ececec;
+}
+
+.zero-car .rectangle-16 {
+  position: absolute;
+  top: 357px;
+  left: 488px;
+  width: 146px;
+  height: 126px;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #ececec;
+}
+
+.zero-car .rectangle-17 {
+  position: absolute;
+  top: 357px;
+  left: 816px;
+  width: 146px;
+  height: 126px;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #ececec;
+}
+
+.zero-car .rectangle-18 {
+  position: absolute;
+  top: 357px;
+  left: 980px;
+  width: 146px;
+  height: 126px;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: #ececec;
+}
+
+.zero-car .rectangle-19 {
+  position: absolute;
+  top: 218px;
+  left: 166px;
+  width: 146px;
+  height: 126px;
+  background-color: #f4f5f9;
+}
+
+.zero-car .rectangle-20 {
+  position: absolute;
+  top: 357px;
+  left: 166px;
+  width: 146px;
+  height: 126px;
+  background-color: #f4f5f9;
+}
+
+.zero-car .rectangle-21 {
+  position: absolute;
+  top: 0;
+  left: 324px;
+  width: 802px;
+  height: 67px;
+  background-color: #0035bd;
+}
+
+.zero-car .text-wrapper-8 {
+  top: 17px;
+  left: 134px;
+  font-family: "Inter", Helvetica;
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 22px;
+  line-height: normal;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-9 {
+  top: 240px;
+  left: 50px;
+  font-family: "Inter", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 24px;
+  line-height: 38px;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-10 {
+  top: 110px;
+  left: 214px;
+  font-family: "Inter", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  line-height: 29px;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-11 {
+  top: 125px;
+  left: 343px;
+  font-family: "Inter", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  line-height: 29px;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-12 {
+  top: 125px;
+  left: 664px;
+  font-family: "Inter", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  line-height: 29px;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-13 {
+  top: 125px;
+  left: 501px;
+  font-family: "Inter", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  line-height: 29px;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-14 {
+  top: 125px;
+  left: 827px;
+  font-family: "Inter", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  line-height: 29px;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-15 {
+  top: 125px;
+  left: 1025px;
+  font-family: "Inter", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  line-height: 29px;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-16 {
+  top: 264px;
+  left: 340px;
+  font-family: "Inter", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  line-height: 29px;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-17 {
+  top: 264px;
+  left: 658px;
+  font-family: "Inter", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  line-height: 29px;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-18 {
+  top: 264px;
+  left: 496px;
+  font-family: "Inter", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  line-height: 29px;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-19 {
+  top: 264px;
+  left: 822px;
+  font-family: "Inter", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  line-height: 29px;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-20 {
+  top: 264px;
+  left: 1022px;
+  font-family: "Inter", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  line-height: 29px;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-21 {
+  top: 403px;
+  left: 392px;
+  font-family: "Inter", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  line-height: 29px;
+  position: absolute;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.zero-car .text-wrapper-22 {
+  top: 403px;
+  left: 719px;
+  font-family: "Inter", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  line-height: 29px;
+  position: absolute;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.zero-car .text-wrapper-23 {
+  top: 403px;
+  left: 549px;
+  font-family: "Inter", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  line-height: 29px;
+  position: absolute;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.zero-car .text-wrapper-24 {
+  top: 403px;
+  left: 865px;
+  font-family: "Inter", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  line-height: 29px;
+  position: absolute;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.zero-car .text-wrapper-25 {
+  top: 403px;
+  left: 1043px;
+  font-family: "Inter", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  line-height: 29px;
+  position: absolute;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.zero-car .km {
+  position: absolute;
+  top: 249px;
+  left: 214px;
+  font-family: "Inter", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: 29px;
+}
+
+.zero-car .text-wrapper-26 {
+  top: 388px;
+  left: 215px;
+  font-family: "Inter", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 18px;
+  text-align: center;
+  line-height: 29px;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-27 {
+  top: 17px;
+  left: 639px;
+  font-family: "Inter", Helvetica;
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 22px;
+  line-height: normal;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .section-3 {
+  position: absolute;
+  width: 6932px;
+  height: 1080px;
+  top: 0;
+  left: 8278px;
+  display: flex;
+}
+
+.zero-car .sc-title {
+  width: 824px;
+  height: 1080px;
+  position: relative;
+}
+
+.zero-car .point-cover-2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 635px;
+  height: 1080px;
+  aspect-ratio: 0.59;
+  object-fit: cover;
+}
+
+.zero-car .sc-title-bg-2 {
+  position: absolute;
+  top: 235px;
+  left: 394px;
+  width: 387px;
+  height: 583px;
+  background-color: #0035bd;
+}
+
+.zero-car .point-small-2 {
+  position: absolute;
+  top: 273px;
+  left: 432px;
+  width: 184px;
+  height: 15px;
+  aspect-ratio: 12.27;
+  object-fit: cover;
+}
+
+.zero-car .sc-line-2 {
+  position: absolute;
+  top: 279px;
+  left: 631px;
+  width: 141px;
+  height: 1px;
+  object-fit: cover;
+}
+
+.zero-car .div-2 {
+  top: 524px;
+  left: 432px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: transparent;
+  font-size: 57px;
+  line-height: normal;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .span {
+  color: #ffffff;
+}
+
+.zero-car .text-wrapper-28 {
+  color: #ddff0e;
+}
+
+.zero-car .text-wrapper-29 {
+  top: 687px;
+  left: 431px;
+  font-family: "Pretendard-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 18px;
+  line-height: 27px;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-30 {
+  top: 732px;
+  left: 731px;
+  transform: rotate(-90.00deg);
+  font-family: "Pretendard-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 15px;
+  line-height: 27px;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .con {
+  margin-top: 333px;
+  width: 446px;
+  height: 571px;
+  position: relative;
+  margin-left: 147px;
+}
+
+.zero-car .box {
+  position: absolute;
+  top: 485px;
+  left: 78px;
+  width: 55px;
+  height: 55px;
+  background-color: #0035bd;
+  border-radius: 19px;
+}
+
+.zero-car .point-list {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 440px;
+  height: 440px;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.zero-car .text-wrapper-31 {
+  top: 500px;
+  left: 94px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 20px;
+  line-height: normal;
+  position: absolute;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.zero-car .text-wrapper-32 {
+  top: 488px;
+  left: 153px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 41px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-33 {
+  position: absolute;
+  top: 547px;
+  left: 153px;
+  font-family: "Pretendard-Regular", Helvetica;
+  font-weight: 400;
+  color: #333333;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.zero-car .sc-con {
+  margin-top: 145px;
+  width: 446px;
+  height: 572px;
+  position: relative;
+  margin-left: 251px;
+}
+
+.zero-car .sc-box {
+  position: absolute;
+  top: 486px;
+  left: 34px;
+  width: 55px;
+  height: 55px;
+  background-color: #0035bd;
+  border-radius: 19px;
+}
+
+.zero-car .text-wrapper-34 {
+  top: 501px;
+  left: 50px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 20px;
+  line-height: normal;
+  position: absolute;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.zero-car .text-wrapper-35 {
+  top: 489px;
+  left: 109px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 41px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-36 {
+  top: 548px;
+  left: 109px;
+  font-family: "Pretendard-Regular", Helvetica;
+  font-weight: 400;
+  color: #333333;
+  font-size: 20px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .con-2 {
+  margin-top: 342px;
+  width: 446px;
+  height: 562px;
+  position: relative;
+  margin-left: 237px;
+}
+
+.zero-car .box-2 {
+  position: absolute;
+  top: 476px;
+  left: 33px;
+  width: 55px;
+  height: 55px;
+  background-color: #0035bd;
+  border-radius: 19px;
+}
+
+.zero-car .text-wrapper-37 {
+  top: 491px;
+  left: 49px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 20px;
+  line-height: normal;
+  position: absolute;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.zero-car .text-wrapper-38 {
+  top: 479px;
+  left: 108px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 41px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-39 {
+  top: 538px;
+  left: 108px;
+  font-family: "Pretendard-Regular", Helvetica;
+  font-weight: 400;
+  color: #333333;
+  font-size: 20px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .con-3 {
+  margin-top: 145px;
+  width: 446px;
+  height: 572px;
+  position: relative;
+  margin-left: 239px;
+}
+
+.zero-car .box-3 {
+  position: absolute;
+  top: 486px;
+  left: 30px;
+  width: 55px;
+  height: 55px;
+  background-color: #0035bd;
+  border-radius: 19px;
+}
+
+.zero-car .text-wrapper-40 {
+  top: 501px;
+  left: 46px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 20px;
+  line-height: normal;
+  position: absolute;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.zero-car .text-wrapper-41 {
+  top: 489px;
+  left: 105px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 41px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-42 {
+  top: 548px;
+  left: 105px;
+  font-family: "Pretendard-Regular", Helvetica;
+  font-weight: 400;
+  color: #333333;
+  font-size: 20px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .con-4 {
+  margin-top: 342px;
+  width: 446px;
+  height: 562px;
+  position: relative;
+  margin-left: 255px;
+}
+
+.zero-car .box-4 {
+  position: absolute;
+  top: 475px;
+  left: 61px;
+  width: 55px;
+  height: 55px;
+  background-color: #0035bd;
+  border-radius: 19px;
+}
+
+.zero-car .text-wrapper-43 {
+  top: 490px;
+  left: 77px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 20px;
+  line-height: normal;
+  position: absolute;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.zero-car .text-wrapper-44 {
+  top: 478px;
+  left: 136px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 41px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-45 {
+  top: 538px;
+  left: 136px;
+  font-family: "Pretendard-Regular", Helvetica;
+  font-weight: 400;
+  color: #333333;
+  font-size: 20px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .con-5 {
+  margin-top: 147px;
+  width: 446px;
+  height: 570px;
+  position: relative;
+  margin-left: 242px;
+}
+
+.zero-car .box-5 {
+  position: absolute;
+  top: 484px;
+  left: 69px;
+  width: 55px;
+  height: 55px;
+  background-color: #0035bd;
+  border-radius: 19px;
+}
+
+.zero-car .text-wrapper-46 {
+  top: 499px;
+  left: 85px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 20px;
+  line-height: normal;
+  position: absolute;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.zero-car .text-wrapper-47 {
+  top: 487px;
+  left: 144px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 41px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-48 {
+  top: 546px;
+  left: 144px;
+  font-family: "Pretendard-Regular", Helvetica;
+  font-weight: 400;
+  color: #333333;
+  font-size: 20px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .con-6 {
+  margin-top: 334px;
+  width: 446px;
+  height: 570px;
+  position: relative;
+  margin-left: 241px;
+}
+
+.zero-car .box-6 {
+  position: absolute;
+  top: 484px;
+  left: 21px;
+  width: 55px;
+  height: 55px;
+  background-color: #0035bd;
+  border-radius: 19px;
+}
+
+.zero-car .text-wrapper-49 {
+  top: 499px;
+  left: 37px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 20px;
+  line-height: normal;
+  position: absolute;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.zero-car .text-wrapper-50 {
+  top: 487px;
+  left: 96px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 41px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-51 {
+  top: 546px;
+  left: 96px;
+  font-family: "Pretendard-Regular", Helvetica;
+  font-weight: 400;
+  color: #333333;
+  font-size: 20px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .con-7 {
+  margin-top: 148px;
+  width: 446px;
+  height: 569px;
+  position: relative;
+  margin-left: 245px;
+}
+
+.zero-car .box-7 {
+  position: absolute;
+  top: 483px;
+  left: 66px;
+  width: 55px;
+  height: 55px;
+  background-color: #0035bd;
+  border-radius: 19px;
+}
+
+.zero-car .text-wrapper-52 {
+  top: 498px;
+  left: 82px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 20px;
+  line-height: normal;
+  position: absolute;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.zero-car .text-wrapper-53 {
+  top: 486px;
+  left: 141px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 41px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-54 {
+  top: 545px;
+  left: 141px;
+  font-family: "Pretendard-Regular", Helvetica;
+  font-weight: 400;
+  color: #333333;
+  font-size: 20px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .con-8 {
+  margin-top: 331px;
+  width: 446px;
+  height: 573px;
+  position: relative;
+  margin-left: 243px;
+}
+
+.zero-car .box-8 {
+  position: absolute;
+  top: 487px;
+  left: 59px;
+  width: 55px;
+  height: 55px;
+  background-color: #0035bd;
+  border-radius: 19px;
+}
+
+.zero-car .text-wrapper-55 {
+  top: 502px;
+  left: 75px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 20px;
+  line-height: normal;
+  position: absolute;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+
+.zero-car .text-wrapper-56 {
+  top: 490px;
+  left: 134px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 41px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-57 {
+  top: 549px;
+  left: 134px;
+  font-family: "Pretendard-Regular", Helvetica;
+  font-weight: 400;
+  color: #333333;
+  font-size: 20px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .section-4 {
+  position: absolute;
+  top: 146px;
+  left: 6464px;
+  width: 1392px;
+  height: 808px;
+}
+
+.zero-car .point-bg {
+  position: absolute;
+  top: 522px;
+  left: 467px;
+  width: 921px;
+  height: 276px;
+  aspect-ratio: 3.34;
+  object-fit: cover;
+}
+
+.zero-car .point-bg-2 {
+  position: absolute;
+  top: 778px;
+  left: 783px;
+  width: 160px;
+  height: 30px;
+  aspect-ratio: 0.19;
+  object-fit: cover;
+}
+
+.zero-car .sc-contents {
+  position: absolute;
+  top: 307px;
+  left: 610px;
+  width: 638px;
+  height: 118px;
+}
+
+.zero-car .rectangle-22 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 634px;
+  height: 118px;
+  background-color: #f7f8fa;
+  border-radius: 20px;
+}
+
+.zero-car .element {
+  top: 33px;
+  left: 95px;
+  font-family: "Pretendard-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #000000;
+  font-size: 22px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .div-3 {
+  top: 68px;
+  left: 119px;
+  font-family: "Pretendard-Regular", Helvetica;
+  font-weight: 400;
+  color: transparent;
+  font-size: 16px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-58 {
+  color: #ff0000;
+}
+
+.zero-car .text-wrapper-59 {
+  color: #828282;
+}
+
+.zero-car .div-4 {
+  top: 105px;
+  left: 501px;
+  font-family: "Pretendard-SemiBold", Helvetica;
+  font-weight: 600;
+  color: transparent;
+  font-size: 65px;
+  text-align: center;
+  line-height: normal;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .text-wrapper-60 {
+  color: #000000;
+}
+
+.zero-car .text-wrapper-61 {
+  color: #0035bd;
+}
+
+.zero-car .text-wrapper-62 {
+  top: 60px;
+  left: 819px;
+  font-family: "Pretendard-Regular", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 34px;
+  line-height: normal;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .point-small-3 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 226px;
+  height: 16px;
+  aspect-ratio: 14.12;
+  object-fit: cover;
+}
+
+.zero-car .section-5 {
+  position: absolute;
+  top: 0;
+  left: 3845px;
+  width: 2587px;
+  height: 1080px;
+}
+
+.zero-car .sc-line-3 {
+  position: absolute;
+  top: 582px;
+  left: 0;
+  width: 1317px;
+  height: 1px;
+  object-fit: cover;
+}
+
+.zero-car .img-2 {
+  position: absolute;
+  top: 0;
+  left: 1317px;
+  width: 1270px;
+  height: 1080px;
+  aspect-ratio: 1.18;
+  object-fit: cover;
+}
+
+.zero-car .point-title {
+  position: absolute;
+  top: 348px;
+  left: 169px;
+  width: 284px;
+  height: 81px;
+  aspect-ratio: 3.51;
+  object-fit: cover;
+}
+
+.zero-car .point-title-2 {
+  position: absolute;
+  top: 348px;
+  left: 479px;
+  width: 283px;
+  height: 82px;
+  aspect-ratio: 3.45;
+  object-fit: cover;
+}
+
+.zero-car .point-title-3 {
+  position: absolute;
+  top: 454px;
+  left: 169px;
+  width: 794px;
+  height: 108px;
+  aspect-ratio: 7.35;
+  object-fit: cover;
+}
+
+.zero-car .point-title-4 {
+  position: absolute;
+  top: 602px;
+  left: 169px;
+  width: 600px;
+  height: 109px;
+  aspect-ratio: 5.5;
+  object-fit: cover;
+}
+
+.zero-car .section-6 {
+  position: absolute;
+  top: 160px;
+  left: 2033px;
+  width: 1700px;
+  height: 746px;
+}
+
+.zero-car .section-7 {
+  position: absolute;
+  top: -61px;
+  left: 0;
+  width: 1920px;
+  height: 1080px;
+}
+
+.zero-car .bg {
+  position: absolute;
+  top: 61px;
+  left: 0;
+  width: 1920px;
+  height: 1019px;
+  aspect-ratio: 1.78;
+  object-fit: cover;
+}
+
+.zero-car .sc-line-4 {
+  position: absolute;
+  top: 840px;
+  left: 360px;
+  width: 1200px;
+  height: 1px;
+  object-fit: cover;
+}
+
+.zero-car .sc-line-5 {
+  position: absolute;
+  top: 637px;
+  left: 360px;
+  width: 1200px;
+  height: 1px;
+  object-fit: cover;
+}
+
+.zero-car .sc-line-6 {
+  position: absolute;
+  top: 429px;
+  left: 360px;
+  width: 1200px;
+  height: 1px;
+  object-fit: cover;
+}
+
+.zero-car .point-title-5 {
+  position: absolute;
+  top: 451px;
+  left: 360px;
+  width: 851px;
+  height: 167px;
+  aspect-ratio: 5.1;
+  object-fit: cover;
+}
+
+.zero-car .point-title-6 {
+  position: absolute;
+  top: 658px;
+  left: 949px;
+  width: 611px;
+  height: 162px;
+  aspect-ratio: 3.77;
+  object-fit: cover;
+}
+
+.zero-car .car {
+  position: absolute;
+  top: 576px;
+  left: 552px;
+  width: 467px;
+  height: 265px;
+  aspect-ratio: 1.76;
+  object-fit: cover;
+}
+
+.zero-car .point-title-7 {
+  position: absolute;
+  top: 340px;
+  left: 360px;
+  width: 447px;
+  height: 105px;
+  aspect-ratio: 4.26;
+  object-fit: cover;
+}
+
+.zero-car .text-wrapper-63 {
+  top: 291px;
+  left: 19632px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 81px;
+  line-height: normal;
+  position: absolute;
+  letter-spacing: 0;
+}
+
+.zero-car .point-end {
+  position: absolute;
+  top: 530px;
+  left: 19632px;
+  width: 391px;
+  height: 55px;
+  aspect-ratio: 7.11;
+  object-fit: cover;
+}
+
+.zero-car .point-end-2 {
+  position: absolute;
+  top: 0;
+  left: 20248px;
+  width: 1223px;
+  height: 939px;
+  aspect-ratio: 1.42;
+  object-fit: cover;
+}
+
+.zero-car .rectangle-23 {
+  position: absolute;
+  top: 687px;
+  left: 19631px;
+  width: 540px;
+  height: 70px;
+  background-color: #000000;
+}
+
+.zero-car .text-wrapper-64 {
+  top: 701px;
+  left: 19821px;
+  font-family: "Pretendard-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 35px;
+  line-height: normal;
+  white-space: nowrap;
+  position: absolute;
+  letter-spacing: 0;
+}
